@@ -1,0 +1,22 @@
+.main-image {
+    background-image: url(https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/affba656-d015-4b96-a8ba-3ef5bbbc2c39/OBMC+MONTESSORI+GH+-+AY+2026+FA.jpg);
+    width: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+
+.footer {
+  position: fixed;
+  background-color: #888;
+  padding: 10px;
+  position: fixed;
+  left: 0%;
+  bottom: 0%;
+  width: 100%;
+  background-origin: padding-box;
+  text-align: center;
+  color: white;
+  
+}
